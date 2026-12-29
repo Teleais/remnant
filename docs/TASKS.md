@@ -110,4 +110,4 @@ Dynamic weather, seasonal changes, and the subtle mystery layer.
 ## STATUS
 **Current Phase:** 2 (Complete)
 **Last Updated:** Phase 2 complete
-**Notes:** Phase 1 + Phase 2 complete. Wildlife with AI behaviors, melee combat, injury/moodle system. Deployed to GitHub at teleias/remnant.
+**Notes:** Phase 1 + Phase 2 complete. Wildlife with AI behaviors, melee combat, injury/moodle system. Deployed to GitHub at Teleais/remnant.
